@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local generated projects
+AwesomeProject/
+documents/AwesomeProject/
+
+# dependencies (explicit)
+node_modules/

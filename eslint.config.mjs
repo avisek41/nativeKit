@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Ignore template source files used for zip generation.
+    "documents/**",
   ]),
 ]);
 
